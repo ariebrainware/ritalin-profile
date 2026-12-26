@@ -1,0 +1,838 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ritalin Company — IT &amp; Media Consultant</title>
+    <meta
+      name="description"
+      content="Ritalin Company provides tech support, custom software development for retail, clinic, and warehouse, plus drone footage, aerial mapping, cinematic production, and end-to-end company profile video &amp; websites."
+    />
+    <link rel="icon" href="assets/favicon.ico" sizes="any" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script>
+      (function () {
+        const stored = localStorage.getItem('ritalin-theme');
+        if (stored === 'light' || stored === 'dark') {
+          document.documentElement.dataset.theme = stored;
+        } else if (window.matchMedia('(prefers-color-scheme: light)').matches) {
+          document.documentElement.dataset.theme = 'light';
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+        <a href="#top" class="brand" aria-label="Ritalin Company home">
+          <img
+            src="assets/ritalin-r-logo-sm.png"
+            alt=""
+            class="brand-mark"
+            width="36"
+            height="36"
+          />
+          <span class="brand-text">
+            <span class="brand-name">RITALIN</span>
+            <span class="brand-sub">COMPANY</span>
+          </span>
+        </a>
+
+        <nav class="site-nav" aria-label="Primary">
+          <a href="#services">Services</a>
+          <a href="#industries">Industries</a>
+          <a href="#media">Ritalin Media</a>
+          <a href="#process">Process</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <button
+            type="button"
+            class="icon-btn theme-toggle"
+            id="themeToggle"
+            aria-label="Switch color theme"
+            title="Switch color theme"
+          >
+            <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8" />
+              <path
+                d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+              />
+            </svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+              <path
+                d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </button>
+          <a href="#contact" class="btn btn-primary btn-sm hide-mobile">Start a Project</a>
+          <button
+            type="button"
+            class="icon-btn menu-btn"
+            id="menuOpen"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobileNav"
+          >
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+              <path
+                d="M4 7h16M4 12h16M4 17h16"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+              />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <dialog class="mobile-dialog" id="mobileNav" aria-label="Mobile navigation">
+      <div class="mobile-dialog-head">
+        <span class="brand-text">
+          <span class="brand-name">RITALIN</span>
+          <span class="brand-sub">COMPANY</span>
+        </span>
+        <button type="button" class="icon-btn" id="menuClose" aria-label="Close navigation menu">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+            <path
+              d="M6 6l12 12M18 6L6 18"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+            />
+          </svg>
+        </button>
+      </div>
+      <nav class="mobile-links" aria-label="Mobile">
+        <a href="#services">Services</a>
+        <a href="#industries">Industries</a>
+        <a href="#media">Ritalin Media</a>
+        <a href="#process">Process</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a href="#contact" class="btn btn-primary btn-block mobile-cta">Start a Project</a>
+    </dialog>
+
+    <main id="main">
+      <!-- HERO -->
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-bg" aria-hidden="true">
+          <img
+            src="assets/hero-aerial.jpg"
+            alt=""
+            class="hero-img"
+            width="1600"
+            height="900"
+            fetchpriority="high"
+          />
+          <div class="hero-scrim"></div>
+        </div>
+        <div class="brand-edge-bar" aria-hidden="true"></div>
+
+        <div class="container hero-content">
+          <div class="eyebrow-pill">
+            <span class="brand-square" aria-hidden="true"></span>
+            <span>IT &amp; Media Consultant &middot; Batam, Indonesia</span>
+          </div>
+
+          <h1 id="hero-title" class="hero-title">
+            Systems that run your business.<br />
+            <span class="text-gradient">Media that tells its story.</span>
+          </h1>
+
+          <p class="hero-lead">
+            Ritalin Company combines dependable tech support and tailored software for retail,
+            clinics, and warehouses with drone footage, aerial mapping, cinematic production, and
+            company profile websites.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#services" class="btn btn-primary">Explore Services</a>
+            <a href="#contact" class="btn btn-ghost">Book a Consultation</a>
+          </div>
+
+          <dl class="hero-metrics" aria-label="Core capabilities overview">
+            <div>
+              <dt>Software Sectors</dt>
+              <dd>Retail &middot; Clinic &middot; Warehouse</dd>
+            </div>
+            <div>
+              <dt>Aerial &amp; Visual</dt>
+              <dd>Drone &middot; Mapping &middot; Cinematic</dd>
+            </div>
+            <div>
+              <dt>Company Profile</dt>
+              <dd>Video &amp; Website Production</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <!-- ABOUT STRIP -->
+      <section class="section about-band">
+        <div class="container about-grid">
+          <div class="reveal">
+            <p class="section-eyebrow">Who We Are</p>
+            <h2 class="section-title">One partner for operations and brand presence.</h2>
+          </div>
+          <div class="about-copy reveal">
+            <p>
+              Most growing businesses end up juggling separate vendors—one team to fix their IT,
+              another to build internal tools, and a production crew to document their milestones.
+              <strong>Ritalin Company</strong> brings both disciplines under a single roof.
+            </p>
+            <p>
+              Operating from Batam, we help teams modernize day-to-day workflows while capturing
+              high-impact visual documentation from the ground and the air.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SERVICES -->
+      <section class="section" id="services" aria-labelledby="services-title">
+        <div class="container">
+          <div class="section-head reveal">
+            <div>
+              <p class="section-eyebrow">Capabilities</p>
+              <h2 id="services-title" class="section-title">Integrated IT &amp; Media Services</h2>
+            </div>
+            <div class="filter-pills" role="tablist" aria-label="Filter services">
+              <button
+                type="button"
+                class="pill is-active"
+                role="tab"
+                aria-selected="true"
+                data-filter="all"
+              >
+                All Services
+              </button>
+              <button
+                type="button"
+                class="pill"
+                role="tab"
+                aria-selected="false"
+                data-filter="it"
+              >
+                IT &amp; Software
+              </button>
+              <button
+                type="button"
+                class="pill"
+                role="tab"
+                aria-selected="false"
+                data-filter="media"
+              >
+                Media &amp; Drone
+              </button>
+              <button
+                type="button"
+                class="pill"
+                role="tab"
+                aria-selected="false"
+                data-filter="profile"
+              >
+                Company Profile
+              </button>
+            </div>
+          </div>
+
+          <div class="services-grid" id="servicesGrid">
+            <article class="card service-card reveal" data-category="it">
+              <div class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22">
+                  <path
+                    d="M12 3l7 4v5c0 5-3.5 8-7 9-3.5-1-7-4-7-9V7l7-4z"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M9 12l2 2 4-4"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <p class="card-tag">IT &amp; Infrastructure</p>
+              <h3>Tech Support</h3>
+              <p>
+                Responsive on-site and remote technical support, workstation setup, network
+                troubleshooting, preventive maintenance, and operational continuity.
+              </p>
+              <ul class="card-list">
+                <li>Hardware &amp; OS maintenance</li>
+                <li>LAN, Wi-Fi &amp; office networking</li>
+                <li>Scheduled IT health checks</li>
+              </ul>
+            </article>
+
+            <article class="card service-card reveal" data-category="it">
+              <div class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22">
+                  <polyline
+                    points="8 6 2 12 8 18"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <polyline
+                    points="16 6 22 12 16 18"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <line
+                    x1="14"
+                    y1="4"
+                    x2="10"
+                    y2="20"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </div>
+              <p class="card-tag">Custom Engineering</p>
+              <h3>Software Development</h3>
+              <p>
+                Purpose-built web and internal applications engineered around real floor workflows
+                in retail stores, medical clinics, and warehouses.
+              </p>
+              <ul class="card-list">
+                <li>Point-of-sale &amp; stock control</li>
+                <li>Clinic queues &amp; patient records</li>
+                <li>Reporting dashboards &amp; APIs</li>
+              </ul>
+            </article>
+
+            <article class="card service-card reveal" data-category="media">
+              <div class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22">
+                  <path
+                    d="M3 7h4l2-2h6l2 2h4v12H3V7z"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linejoin="round"
+                  />
+                  <circle cx="12" cy="13" r="3.5" fill="none" stroke="currentColor" stroke-width="1.8" />
+                </svg>
+              </div>
+              <p class="card-tag">Visual Capture</p>
+              <h3>Media &amp; Documentation</h3>
+              <p>
+                Structured photo and video documentation for corporate events, workshops, facility
+                inspections, launches, and behind-the-scenes operations.
+              </p>
+              <ul class="card-list">
+                <li>Event &amp; milestone coverage</li>
+                <li>Inspection &amp; progress logs</li>
+                <li>Ready-to-publish social edits</li>
+              </ul>
+            </article>
+
+            <article class="card service-card reveal" data-category="media">
+              <div class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22">
+                  <circle cx="6" cy="6" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8" />
+                  <circle cx="18" cy="6" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8" />
+                  <circle cx="6" cy="18" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8" />
+                  <circle cx="18" cy="18" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8" />
+                  <path
+                    d="M8 8l8 8M16 8l-8 8"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                  />
+                  <rect x="9.5" y="9.5" width="5" height="5" rx="1" fill="currentColor" />
+                </svg>
+              </div>
+              <p class="card-tag">Aerial Production</p>
+              <h3>Drone Footage &amp; Mapping</h3>
+              <p>
+                Smooth aerial cinematography paired with practical site mapping and top-down
+                orthomosaic documentation for estates, plants, and logistics hubs.
+              </p>
+              <ul class="card-list">
+                <li>4K aerial flyovers &amp; reveals</li>
+                <li>Area mapping &amp; progress tracking</li>
+                <li>Safe, planned flight operations</li>
+              </ul>
+            </article>
+
+            <article class="card service-card reveal" data-category="media">
+              <div class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22">
+                  <rect x="3" y="5" width="14" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.8" />
+                  <path
+                    d="M17 10l4-2.5v9L17 14"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <p class="card-tag">Storytelling</p>
+              <h3>Cinematic Production</h3>
+              <p>
+                Commercial-grade framing, gimbal motion, sound design, and color grading crafted to
+                elevate brand films, product spots, and highlight reels.
+              </p>
+              <ul class="card-list">
+                <li>Concept, scripting &amp; shot list</li>
+                <li>Stabilized ground &amp; aerial shoots</li>
+                <li>Color grading &amp; audio mix</li>
+              </ul>
+            </article>
+
+            <article class="card service-card card-featured reveal" data-category="profile">
+              <div class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22">
+                  <rect x="3" y="4" width="18" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="1.8" />
+                  <path
+                    d="M10 8.5l4.5 2.5-4.5 2.5v-5zM8 20h8M12 17v3"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <p class="card-tag">Signature Bundle</p>
+              <h3>Company Profile: Video &amp; Website</h3>
+              <p>
+                Launch a cohesive brand presence in one engagement—we shoot your company profile
+                film and design the responsive website that showcases it.
+              </p>
+              <ul class="card-list">
+                <li>Unified visual &amp; brand direction</li>
+                <li>Executive &amp; facility profile video</li>
+                <li>Fast, mobile-ready profile site</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- VISUAL SHOWCASE -->
+      <section class="section showcase-section" aria-labelledby="showcase-title">
+        <div class="container">
+          <div class="section-head reveal">
+            <div>
+              <p class="section-eyebrow">In Practice</p>
+              <h2 id="showcase-title" class="section-title">Crafted across screen, ground, and sky.</h2>
+            </div>
+          </div>
+
+          <div class="showcase-grid">
+            <figure class="showcase-item reveal">
+              <img
+                src="assets/service-software.jpg"
+                alt="Minimalist dark software engineering desk with analytics and inventory dashboard displays"
+                width="1280"
+                height="720"
+                loading="lazy"
+              />
+              <figcaption>
+                <strong>Digital Operations</strong>
+                <span>Custom dashboards, POS, and internal tools built for daily speed.</span>
+              </figcaption>
+            </figure>
+
+            <figure class="showcase-item reveal">
+              <img
+                src="assets/service-drone-mapping.jpg"
+                alt="Cinema mapping drone flying above a commercial warehouse complex with subtle survey lines"
+                width="1280"
+                height="720"
+                loading="lazy"
+              />
+              <figcaption>
+                <strong>Aerial Mapping &amp; Inspection</strong>
+                <span>High-resolution top-down surveys and industrial progress flyovers.</span>
+              </figcaption>
+            </figure>
+
+            <figure class="showcase-item reveal">
+              <img
+                src="assets/service-cinematic.jpg"
+                alt="Commercial cinema camera rig on stabilizer in a warm terracotta-lit studio"
+                width="1280"
+                height="720"
+                loading="lazy"
+              />
+              <figcaption>
+                <strong>Cinematic Storytelling</strong>
+                <span>Studio and location production with refined color and pacing.</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- INDUSTRIES -->
+      <section class="section" id="industries" aria-labelledby="industries-title">
+        <div class="container">
+          <div class="section-head reveal">
+            <div>
+              <p class="section-eyebrow">Domain Focus</p>
+              <h2 id="industries-title" class="section-title">Tailored for Real-World Operations</h2>
+            </div>
+            <p class="section-subcopy">
+              Software and tech support shaped around the sectors where reliability directly moves
+              revenue and trust.
+            </p>
+          </div>
+
+          <div class="industries-grid">
+            <article class="industry-card reveal">
+              <span class="industry-index" aria-hidden="true">01</span>
+              <h3>Retail</h3>
+              <p>
+                Keep every checkout, shelf, and branch connected—plus clean visual content for
+                store launches and promotions.
+              </p>
+              <div class="tag-row">
+                <span>POS &amp; Billing</span>
+                <span>Multi-Branch Stock</span>
+                <span>Hardware Support</span>
+                <span>Promo Media</span>
+              </div>
+            </article>
+
+            <article class="industry-card reveal">
+              <span class="industry-index" aria-hidden="true">02</span>
+              <h3>Clinic &amp; Healthcare</h3>
+              <p>
+                Streamline patient registration, appointment scheduling, and staff workflows while
+                building trust with calm, polished facility profiles.
+              </p>
+              <div class="tag-row">
+                <span>Patient Queues</span>
+                <span>Scheduling &amp; Records</span>
+                <span>Clinic IT Support</span>
+                <span>Profile Video</span>
+              </div>
+            </article>
+
+            <article class="industry-card reveal">
+              <span class="industry-index" aria-hidden="true">03</span>
+              <h3>Warehouse &amp; Logistics</h3>
+              <p>
+                Gain clear visibility over stock movement, network stability, and physical site
+                layouts from the floor up to 120 meters.
+              </p>
+              <div class="tag-row">
+                <span>Inventory Tracking</span>
+                <span>Dispatch Dashboards</span>
+                <span>Aerial Site Mapping</span>
+                <span>Inspection Logs</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- RITALIN MEDIA SUB-BRAND -->
+      <section class="media-division" id="media" aria-labelledby="media-title">
+        <div class="container media-grid">
+          <div class="media-visual reveal">
+            <div class="media-logo-frame">
+              <img
+                src="assets/ritalin-media-white.png"
+                alt="Ritalin Media circular monogram logo"
+                width="320"
+                height="320"
+                loading="lazy"
+              />
+            </div>
+            <div class="media-swatches" aria-label="Ritalin Media brand palette">
+              <span class="swatch swatch-dark"><span>#1A1A1A</span></span>
+              <span class="swatch swatch-nude"><span>#BD8270</span></span>
+              <span class="swatch swatch-light"><span>#FFFFFF</span></span>
+            </div>
+          </div>
+
+          <div class="media-copy reveal">
+            <p class="media-eyebrow">Creative Division &middot; Batam</p>
+            <h2 id="media-title" class="media-title">Ritalin Media</h2>
+            <p>
+              Our dedicated aerial photography and visual production studio. Built for sharp
+              landscapes, commercial events, inspection shoots, and cinematic brand films—pairing
+              technical precision with an understated, editorial look.
+            </p>
+
+            <div class="highlight-icons">
+              <div class="highlight-chip">
+                <img src="assets/icon-bts.png" alt="" width="48" height="48" loading="lazy" />
+                <span>BTS</span>
+              </div>
+              <div class="highlight-chip">
+                <img src="assets/icon-landscape.png" alt="" width="48" height="48" loading="lazy" />
+                <span>Landscape</span>
+              </div>
+              <div class="highlight-chip">
+                <img src="assets/icon-gear.png" alt="" width="48" height="48" loading="lazy" />
+                <span>Gear</span>
+              </div>
+            </div>
+
+            <a href="#contact" class="btn btn-nude">Request a Media Shoot</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROCESS -->
+      <section class="section" id="process" aria-labelledby="process-title">
+        <div class="container">
+          <div class="section-head reveal">
+            <div>
+              <p class="section-eyebrow">How We Work</p>
+              <h2 id="process-title" class="section-title">Clear steps from brief to launch.</h2>
+            </div>
+          </div>
+
+          <ol class="process-grid">
+            <li class="process-step reveal">
+              <span class="step-num">01</span>
+              <h3>Discover</h3>
+              <p>We map your operational pain points, site conditions, or brand story objectives.</p>
+            </li>
+            <li class="process-step reveal">
+              <span class="step-num">02</span>
+              <h3>Design &amp; Plan</h3>
+              <p>You get a clear scope—architecture &amp; wireframes for IT, or flight &amp; shot plans for media.</p>
+            </li>
+            <li class="process-step reveal">
+              <span class="step-num">03</span>
+              <h3>Build &amp; Produce</h3>
+              <p>Iterative software delivery, system rollout, or on-location drone and cinema shoots.</p>
+            </li>
+            <li class="process-step reveal">
+              <span class="step-num">04</span>
+              <h3>Support &amp; Scale</h3>
+              <p>Post-launch maintenance, team onboarding, and fresh documentation as you grow.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- PROFILE PACKAGE CTA -->
+      <section class="section cta-section">
+        <div class="container">
+          <div class="cta-banner reveal">
+            <div>
+              <p class="cta-eyebrow">Company Profile Bundle</p>
+              <h2>Need both a profile video and a website?</h2>
+              <p>
+                We script, shoot, edit, and build your digital home together—so your brand looks
+                unmistakably consistent in pitch decks, client meetings, and search results.
+              </p>
+            </div>
+            <div class="cta-actions">
+              <a href="#contact" class="btn btn-white">Get a Quotation</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section class="section" id="contact" aria-labelledby="contact-title">
+        <div class="container contact-grid">
+          <div class="contact-info reveal">
+            <p class="section-eyebrow">Get In Touch</p>
+            <h2 id="contact-title" class="section-title">Let&rsquo;s build something solid.</h2>
+            <p class="contact-lead">
+              Reach out directly for IT support retainers, custom software quotes, drone mapping, or
+              company profile production.
+            </p>
+
+            <div class="founder-card">
+              <img
+                src="assets/ritalin-r-logo-sm.png"
+                alt=""
+                class="founder-mark"
+                width="48"
+                height="48"
+                loading="lazy"
+              />
+              <div>
+                <p class="founder-name">Muhamad Arie, S.T.</p>
+                <p class="founder-role">CEO &amp; Founder &middot; Ritalin Company</p>
+              </div>
+            </div>
+
+            <dl class="contact-details">
+              <div>
+                <dt>Email</dt>
+                <dd>
+                  <a href="mailto:ariebrainware@ritalincompany.com">ariebrainware@ritalincompany.com</a>
+                </dd>
+              </div>
+              <div>
+                <dt>Website</dt>
+                <dd><a href="https://www.ritalincompany.com" target="_blank" rel="noreferrer">www.ritalincompany.com</a></dd>
+              </div>
+              <div>
+                <dt>Address</dt>
+                <dd>Kavling Lama, Sagulung, 29439, Batam</dd>
+              </div>
+            </dl>
+          </div>
+
+          <form class="contact-form reveal" id="briefForm" novalidate>
+            <h3>Start a Project Brief</h3>
+            <p class="form-note">Prepare a clean inquiry to send via email.</p>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="clientName">Your Name</label>
+                <input
+                  type="text"
+                  id="clientName"
+                  name="name"
+                  autocomplete="name"
+                  placeholder="e.g. Budi Santoso"
+                  required
+                />
+              </div>
+              <div class="field">
+                <label for="clientCompany">Company / Business</label>
+                <input
+                  type="text"
+                  id="clientCompany"
+                  name="company"
+                  autocomplete="organization"
+                  placeholder="e.g. Batam Logistics"
+                />
+              </div>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="serviceSelect">Primary Service</label>
+                <select id="serviceSelect" name="service" required>
+                  <option value="Company Profile (Video & Website)">Company Profile (Video &amp; Website)</option>
+                  <option value="Software Development (Retail / Clinic / Warehouse)">Software Development</option>
+                  <option value="Tech Support & IT Maintenance">Tech Support &amp; IT Maintenance</option>
+                  <option value="Drone Footage & Aerial Mapping">Drone Footage &amp; Aerial Mapping</option>
+                  <option value="Cinematic & Event Documentation">Cinematic &amp; Event Documentation</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="sectorSelect">Industry</label>
+                <select id="sectorSelect" name="sector">
+                  <option value="Retail">Retail</option>
+                  <option value="Clinic / Healthcare">Clinic / Healthcare</option>
+                  <option value="Warehouse / Logistics">Warehouse / Logistics</option>
+                  <option value="Corporate / Event">Corporate / Event</option>
+                  <option value="Other">Other</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="projectDetails">Project Details</label>
+              <textarea
+                id="projectDetails"
+                name="details"
+                rows="4"
+                placeholder="Share your goals, timeline, or location..."
+                required
+              ></textarea>
+            </div>
+
+            <p class="form-error" id="formError" role="alert" hidden></p>
+
+            <button type="submit" class="btn btn-primary btn-block">Prepare Inquiry</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <img
+            src="assets/ritalin-r-logo-sm.png"
+            alt=""
+            class="brand-mark"
+            width="30"
+            height="30"
+            loading="lazy"
+          />
+          <div>
+            <p class="footer-name">RITALIN COMPANY</p>
+            <p class="footer-tag">IT and Media Consultant &middot; Batam</p>
+          </div>
+        </div>
+
+        <nav class="footer-links" aria-label="Footer">
+          <a href="#services">Services</a>
+          <a href="#industries">Industries</a>
+          <a href="#media">Ritalin Media</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <p class="footer-copy">&copy; 2026 Ritalin Company. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <dialog class="summary-dialog" id="briefDialog" aria-labelledby="dialogTitle">
+      <div class="summary-head">
+        <h3 id="dialogTitle">Your Project Brief is Ready</h3>
+        <button type="button" class="icon-btn" id="dialogClose" aria-label="Close summary dialog">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+            <path
+              d="M6 6l12 12M18 6L6 18"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+            />
+          </svg>
+        </button>
+      </div>
+      <p class="summary-intro">Send this directly to Ritalin Company via email.</p>
+      <pre class="summary-preview" id="briefPreview"></pre>
+      <div class="summary-actions">
+        <a id="mailLink" href="#" class="btn btn-primary">Send via Email</a>
+        <button type="button" id="copyBrief" class="btn btn-ghost">Copy Text</button>
+      </div>
+    </dialog>
+
+    <script src="script.js"></script>
+  </body>
+</html>
